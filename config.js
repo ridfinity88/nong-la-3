@@ -1,7 +1,7 @@
 window.APP_CONFIG = Object.freeze({
-  LIFF_ID: '2011499508-tPfya4Ma',
-  GAS_WEB_APP_URL: 'https://script.google.com/macros/s/AKfycbzkjwZcgvXm5I0qhi7MrZSyfwnQyOmuDJnVq88jQmsQuTOyjLDy-o1U0yq2Nf1sGmDscQ/exec',
-  DEPARTMENT: 'วิศวกรรมผลิต 1',
+  LIFF_ID: '2013476019-BTbF4PWk',
+  GAS_WEB_APP_URL: 'https://script.google.com/macros/s/AKfycbzm4-51VM8qKefeKPp64jAh12gUXgIPrWtNbYUUgwyX6HUC1rgciEi2T8-99Q6Tz07V/exec',
+  DEPARTMENT: 'วิศวกรรมผลิต 3',
   APP_NAME: '>สวัสดีหนุ่มกะ(จะ)ลา',
   MOBILE_ONLY: true,
   REQUIRE_GROUP_CONTEXT: true,
